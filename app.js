@@ -1,0 +1,20 @@
+const express = require("express");
+
+const app = express();
+
+app.use(express.json());
+
+const departmentRoutes = require("./routes/departmentRoutes");
+const employeeRoutes = require("./routes/employeeRoutes");
+
+app.use("/api/departments", departmentRoutes);
+app.use("/api/employees", employeeRoutes);
+
+app.get("/", (req, res) => {
+    res.send("Employee Leave and Attendance Management API is running!");
+});
+
+const errorHandler = require("./middleware/errorHandler");
+app.use(errorHandler);
+
+module.exports = app;

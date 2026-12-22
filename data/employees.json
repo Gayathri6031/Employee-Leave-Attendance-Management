@@ -1,0 +1,10 @@
+[
+  {
+    "employeeId": "EMP001",
+    "name": "Anu",
+    "email": "anu@example.com",
+    "departmentId": "DEP001",
+    "joiningDate": "2026-12-22",
+    "status": "Active"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "employeeleaveandattendence",
+  "version": "1.0.0",
+  "description": "A web-based system for managing employee attendance, leave requests and approvals.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gayathri6031/Employee-Leave-Attendance-Management.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Gayathri6031/Employee-Leave-Attendance-Management/issues"
+  },
+  "homepage": "https://github.com/Gayathri6031/Employee-Leave-Attendance-Management#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
