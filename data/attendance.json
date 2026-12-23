@@ -1,0 +1,18 @@
+[
+  {
+    "attendanceId": "ATT001",
+    "employeeId": "EMP001",
+    "date": "2026-12-23",
+    "checkIn": "09:00",
+    "checkOut": "17:00",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT002",
+    "employeeId": "EMP001",
+    "date": "2026-12-24",
+    "checkIn": "09:00",
+    "checkOut": "17:00",
+    "status": "PRESENT"
+  }
+]
