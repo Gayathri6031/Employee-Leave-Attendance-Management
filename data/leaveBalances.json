@@ -1,0 +1,16 @@
+[
+    {
+        "balanceId": "BAL001",
+        "employeeId": "EMP001",
+        "leaveType": "CASUAL",
+        "allocatedDays": 12,
+        "usedDays": 3
+    },
+    {
+        "balanceId": "BAL002",
+        "employeeId": "EMP001",
+        "leaveType": "SICK",
+        "allocatedDays": 10,
+        "usedDays": 2
+    }
+]
